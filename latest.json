@@ -1,11 +1,11 @@
 {
     "size":  86343490,
-    "notes":  "5.48.0：每日一抽/通知隐藏机翻名；收藏迁移保留；透明头像白底修复",
-    "versionName":  "5.48.0",
-    "sha256":  "82fb0a9faff96fadfdb67dba09d1ded9a54ea049cd909e337240c673a844c62d",
-    "versionCode":  138,
-    "apkUrl":  "https://github.com/zhenlin147/GalCalendar/releases/download/v5.48.0/GalCalendar-v5.48.0.apk",
+    "notes":  "5.49.0：每日一抽补充头像；收藏签可删除；抽签头像可放大；机翻隐藏修复",
+    "versionName":  "5.49.0",
+    "sha256":  "453ce1eb2971b67dbf584f10369565bab900c24111946a79af300d967e2de37c",
+    "versionCode":  139,
+    "apkUrl":  "https://github.com/zhenlin147/GalCalendar/releases/download/v5.49.0/GalCalendar-v5.49.0.apk",
     "apkUrls":  [
-                    "https://github.com/zhenlin147/GalCalendar/releases/download/v5.48.0/GalCalendar-v5.48.0.apk"
+                    "https://github.com/zhenlin147/GalCalendar/releases/download/v5.49.0/GalCalendar-v5.49.0.apk"
                 ]
 }
